@@ -1,13 +1,13 @@
 # Manufacturing Production & Quality Analytics
 ### End-to-End Data Engineering Project
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on building an end-to-end manufacturing data pipeline using **Databricks, PySpark, Delta Lake, and Lakeflow Spark Declarative Pipelines**.
 
 The objective is to process manufacturing data from multiple CSV files, perform data cleaning and validation, create business-ready analytics tables, and develop an interactive dashboard to monitor production performance, machine efficiency, product quality, and downtime.
 
-## 🎯 Business Problem
+##  Business Problem
 
 Manufacturing companies collect operational data from different factories, machines, production activities, quality inspections, and machine downtime records.
 
@@ -20,7 +20,7 @@ Managing these datasets manually can lead to:
 
 This project addresses these challenges by developing an automated and structured data pipeline.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Databricks** – Data engineering platform
 - **PySpark** – Data processing and transformation
@@ -30,7 +30,7 @@ This project addresses these challenges by developing an automated and structure
 - **Databricks Workflows** – Job orchestration
 - **Databricks AI/BI Dashboard** – Data visualization
 
-## 📂 Source Datasets
+##  Source Datasets
 
 The project uses four CSV files:
 
@@ -41,9 +41,9 @@ The project uses four CSV files:
 | quality_inspections.csv | Product quality inspection records |
 | machine_downtime.csv | Machine downtime information |
 
-## 🏗️ Project Architecture
+##  Project Architecture
+![Architecture(images/Architecture.png)]
 
-The project follows the **Medallion Architecture**.
 
 ### 1. Bronze Layer – Raw Data Ingestion
 
@@ -72,7 +72,7 @@ Created four analytical tables:
 | gold_quality_analysis | Product quality analysis |
 | gold_downtime_analysis | Machine downtime analysis |
 
-## 🔄 Data Pipeline Workflow
+##  Data Pipeline Workflow
 
 The complete data flow:
 
@@ -80,7 +80,7 @@ The complete data flow:
 
 Lakeflow Spark Declarative Pipelines manages the dependencies between data layers, while Databricks Workflows orchestrates pipeline execution and validation tasks.
 
-## 📊 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The project focuses on the following manufacturing metrics:
 
@@ -95,7 +95,7 @@ The project focuses on the following manufacturing metrics:
 - Total Good Units
 - Defect Rate Percentage
 
-## 📈 Dashboard
+##  Dashboard
 
 The manufacturing analytics dashboard is organized into three reporting pages.
 
@@ -130,7 +130,7 @@ The manufacturing analytics dashboard is organized into three reporting pages.
 - Defect Type
 - Downtime Reason
 
-## 💡 Business Questions Answered
+##  Business Questions Answered
 
 1. How many units were produced?
 2. What is the actual output compared with ideal production?
@@ -145,7 +145,7 @@ The manufacturing analytics dashboard is organized into three reporting pages.
 11. How many records were rejected?
 12. How much source data was successfully processed?
 
-## ✅ Data Quality & Validation
+##  Data Quality & Validation
 
 Implemented validation checks for:
 
@@ -165,7 +165,7 @@ Bronze Records = Valid Records + Rejected Records
 
 This ensures data consistency across the pipeline.
 
-## 📁 Final Deliverables
+##  Final Deliverables
 
 - Four Bronze raw ingestion tables.
 - Silver validated, valid, and rejected datasets.
@@ -175,7 +175,7 @@ This ensures data consistency across the pipeline.
 - One optional validation notebook.
 - One AI/BI Dashboard with three pages.
 
-## 🚀 Project Outcome
+##  Project Outcome
 
 This project demonstrates an end-to-end data engineering solution for manufacturing analytics.
 
