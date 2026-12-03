@@ -74,7 +74,7 @@ Created four analytical tables:
 
 ##  Data Pipeline Workflow
 
-The complete data flow:
+![Data Pipeline Workflow](images/manufacturing_ETL_pipeline.png)
 
 **CSV Files → Bronze → Silver → Gold → Lakeflow SDP → Databricks Workflows → AI/BI Dashboard**
 
