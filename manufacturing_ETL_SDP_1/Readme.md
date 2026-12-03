@@ -42,7 +42,7 @@ The project uses four CSV files:
 | machine_downtime.csv | Machine downtime information |
 
 ##  Project Architecture
-![Architecture(images/Architecture.png)]
+![Architecture](images/Architecture.png)
 
 
 ### 1. Bronze Layer – Raw Data Ingestion
